@@ -193,7 +193,3 @@ Ensure the dataset is in the same directory.
 **Amal Thomas**  
 BSc (Hons) Artificial Intelligence (2025)  
 Statistical Modelling & Data Analysis
-
----
-
-This README reflects the actual work performed in the notebook, with detailed emphasis on **statistical inference**, **hypothesis testing**, and **methodological reasoning**.
