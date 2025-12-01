@@ -191,5 +191,4 @@ Ensure the dataset is in the same directory.
 ## 8. Author
 
 **Amal Thomas**  
-BSc (Hons) Artificial Intelligence (2025)  
-Statistical Modelling & Data Analysis
+
